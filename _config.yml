@@ -79,7 +79,7 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
-      comments: false
+      comments: true
       share: false
       related: false
       show_date: true
@@ -97,3 +97,14 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
+
+repository: Joehuu/blog
+comments:
+  provider: "giscus"
+  giscus:
+    repo_id              : R_kgDOI-BuOQ
+    category_name        : General
+    category_id          : DIC_kwDOI-BuOc4DNVc0
+    discussion_term      : pathname
+    reactions_enabled    : 1
+    theme                : dark
